@@ -6,7 +6,7 @@ This is a web-based prototype I built for the "Open Source Hardware" screening t
 
 I focused on building a clean, responsive UI where users can interact with the board (toggling an LED) and see the corresponding C++ code update in real-time. It’s designed to show how React state can simulate hardware logic without needing a heavy backend.
 
-**👉 Live Demo:** [(https://fossee-arduino-p3q47fwvq-alis-projects-eb70b3f4.vercel.app/)]
+**👉 Live Demo:** [Open the simulator](https://fossee-arduino-p3q47fwvq-alis-projects-eb70b3f4.vercel.app/)
 
 ---
 
@@ -29,7 +29,7 @@ If you want to test the code on your own machine:
 
 1.  **Clone the repo:**
     ```bash
-    git clone [(https://github.com/ali0786mehdi/fossee-arduino-sim.git)
+    git clone https://github.com/ali0786mehdi/fossee-arduino-sim.git
     ```
 2.  **Go into the folder:**
     ```bash
@@ -37,15 +37,16 @@ If you want to test the code on your own machine:
     ```
 3.  **Install the packages:**
     ```bash
-    npm install
+    npm ci
     ```
 4.  **Run the app:**
     ```bash
     npm run dev
     ```
 
-## Why I Used React
-I chose React for this task because hardware simulators need to feel instant. If I used a traditional backend for every button click, there would be lag. By using React's state management, the LED responds instantly—just like real hardware. It also keeps the code modular, so adding new components (like sensors) in the future would be straightforward.
+## How it works
+
+The board and the C++ preview read the same React state in [App.jsx](src/App.jsx). Toggle the button and compare the LED with the pin value in the preview. This models a state change in the browser. It does not compile C++ or emulate a microcontroller.
 
 ---
 *Submitted by ALI MEHDI MIRZA*
